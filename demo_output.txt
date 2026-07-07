@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\我爱数学\Desktop\AI-Report-Agent\main.py", line 1, in <module>
+    from workflow import build_workflow
+  File "C:\Users\我爱数学\Desktop\AI-Report-Agent\workflow.py", line 1, in <module>
+    from langgraph.graph import StateGraph, END
+ModuleNotFoundError: No module named 'langgraph'
